@@ -19,7 +19,7 @@ Timing guide: ~40 s per slide, 7 slides. Figures are in `task1_duality/figures/`
 > Minimising the Lagrangian over x gives the **dual function** g(λ). The **dual problem** is: maximise g(λ) over λ ≥ 0.
 > Two things to notice: the dual is *always* concave — even if the primal is a mess — and its variables are prices, not decisions.
 
-*(Point at fig1: blue curve = objective, shaded band = feasible set, purple curves = Lagrangians for different prices.)*
+*(Point at fig1: blue curve = objective, shaded band = feasible set, magenta curves = Lagrangians for different prices.)*
 
 ### Slide 3 — Weak duality (1:10–1:55)
 
