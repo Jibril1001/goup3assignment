@@ -24,8 +24,8 @@
     "n_support_cvxpy": 60,
     "n_support_sklearn": 60,
     "same_support_set": true,
-    "cvxpy_time_s": 0.015843988999904468,
-    "sklearn_time_s": 0.002282637000007526
+    "cvxpy_time_s": 0.017958578002435388,
+    "sklearn_time_s": 0.0028937349998159334
   },
   "kkt_2d": {
     "status": "optimal",
@@ -529,7 +529,7 @@
     {
       "solver": "CLARABEL",
       "status": "optimal",
-      "solve_time_ms": 2.1964390000000003,
+      "solve_time_ms": 2.578209,
       "objective": 55.85919278774343,
       "rel_w_diff_vs_sklearn": 2.544301693299409e-07,
       "rel_w_diff_vs_clarabel": 0.0,
@@ -539,7 +539,7 @@
     {
       "solver": "OSQP",
       "status": "optimal",
-      "solve_time_ms": 25.462882999999998,
+      "solve_time_ms": 29.057078999999998,
       "objective": 55.85919280661112,
       "rel_w_diff_vs_sklearn": 2.5197307840859196e-07,
       "rel_w_diff_vs_clarabel": 2.566843506600398e-09,
@@ -549,7 +549,7 @@
     {
       "solver": "SCS",
       "status": "optimal",
-      "solve_time_ms": 7.229596,
+      "solve_time_ms": 7.688261,
       "objective": 55.859192798816224,
       "rel_w_diff_vs_sklearn": 2.496603609359115e-07,
       "rel_w_diff_vs_clarabel": 5.5242045274159355e-09,
@@ -559,7 +559,7 @@
     {
       "solver": "sklearn (libsvm SMO)",
       "status": "converged",
-      "solve_time_ms": 1.710406000029252,
+      "solve_time_ms": 2.149031999579165,
       "objective": 55.85919278774343,
       "rel_w_diff_vs_sklearn": 0.0,
       "rel_w_diff_vs_clarabel": 2.5443010492303816e-07,
