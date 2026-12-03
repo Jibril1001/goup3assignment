@@ -36,7 +36,7 @@
     "status": "optimal",
     "solver": "CLARABEL",
     "iterations": 7,
-    "solve_time_ms": 0.14704799999999998,
+    "solve_time_ms": 0.141477,
     "objective": 0.03913003271034404,
     "weights": {
       "US Equity": 0.262384,
