@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 
 # Validated categorical palette (fixed order, never cycled)
 BLUE, ORANGE, AQUA, YELLOW, MAGENTA, GREEN, VIOLET, RED = (
-    "#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647")
+    "#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#c2189a", "#ec4647")
 SERIES = [BLUE, ORANGE, AQUA, YELLOW, MAGENTA, GREEN, VIOLET, RED]
 TEXT, TEXT2, GRID = "#191919", "#666666", "#e6e6e6"
 

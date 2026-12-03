@@ -296,8 +296,9 @@ if len(trace):
            title="Primal cost ↓ and dual cost ↑ meet at the optimum")
     ax.legend()
     ax = axes[1]
-    for col, lab, c in [(3, "duality gap", VIOLET), (4, "primal residual", BLUE), (5, "dual residual", ORANGE)]:
-        ax.semilogy(it, np.abs(trace[:, col]) + 1e-16, "o-", color=c, ms=6, label=lab)
+    for col, lab, c, fmt in [(3, "duality gap", VIOLET, "D--"), (4, "primal residual", BLUE, "o-"),
+                             (5, "dual residual", ORANGE, "s-")]:
+        ax.semilogy(it, np.abs(trace[:, col]) + 1e-16, fmt, color=c, ms=6, label=lab)
     ax.axhline(1e-8, color=RED, ls="--", lw=1.2)
     ax.text(it[0], 1.6e-8, "solver tolerance 10⁻⁸", color=RED, fontsize=10)
     ax.set(xlabel="interior-point iteration", ylabel="value (log)", title="Gap & residuals → 0")
